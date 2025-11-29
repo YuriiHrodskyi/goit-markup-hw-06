@@ -7,7 +7,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Raleway:wght@700&family=Roboto:ital,wdth,wght@0,75..100,100..900;1,75..100,100..900&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Raleway:wght@700&family=Roboto:ital,wdth,wght@0,400;500;700;1,400;500;700&display=swap"
       rel="stylesheet"
     />
     <link
@@ -17,7 +17,6 @@
     <link rel="stylesheet" href="./css/styles.css" />
   </head>
   <body>
-    <!-- #region header -->
     <header class="page-header">
       <div class="container">
         <nav class="page-nav">
@@ -50,19 +49,88 @@
             </li>
           </ul>
         </address>
+
+        <button class="burger-button" type="button">
+          <svg class="burger-icon" width="24" height="24">
+            <use href="./images/icons.svg#icon-burger"></use>
+          </svg>
+        </button>
+      </div>
+
+      <div class="mobile-menu">
+        <div class="container mobile-menu-container">
+          <button type="button" class="close-popup mobile-menu-close">
+            <svg class="close-popup-icon" width="8" height="8">
+              <use href="./images/icons.svg#icon-close-black"></use>
+            </svg>
+          </button>
+
+          <nav class="mobile-nav">
+            <ul class="mobile-link">
+              <li><a href="" class="mobile-list current">Studio</a></li>
+              <li><a href="" class="mobile-list">Portfolio</a></li>
+              <li><a href="" class="mobile-list">Contacts</a></li>
+            </ul>
+          </nav>
+
+          <div class="address-social">
+            <address class="mobile-add">
+              <ul class="mobile-add-item">
+                <li>
+                  <a class="link-contacts number" href="tel:+110001111111"
+                    >+11 (000) 111-11-11</a
+                  >
+                </li>
+                <li>
+                  <a class="link-contacts" href="mailto:info@devstudio.com"
+                    >info@devstudio.com</a
+                  >
+                </li>
+              </ul>
+            </address>
+            <div class="mobile-social">
+              <ul class="socials-list mobile-socials-list">
+                <li class="socials-list-item">
+                  <a class="socials-list-link" href="">
+                    <svg class="socials-icon" width="24" height="24">
+                      <use href="./images/icons.svg#icon-instagram"></use>
+                    </svg>
+                  </a>
+                </li>
+                <li class="socials-list-item">
+                  <a class="socials-list-link" href="">
+                    <svg class="socials-icon" width="24" height="24">
+                      <use href="./images/icons.svg#icon-twitter"></use>
+                    </svg>
+                  </a>
+                </li>
+                <li class="socials-list-item">
+                  <a class="socials-list-link" href="">
+                    <svg class="socials-icon" width="24" height="24">
+                      <use href="./images/icons.svg#icon-facebook"></use>
+                    </svg>
+                  </a>
+                </li>
+                <li class="socials-list-item">
+                  <a class="socials-list-link" href="">
+                    <svg class="socials-icon" width="24" height="24">
+                      <use href="./images/icons.svg#icon-linkedin"></use>
+                    </svg>
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
       </div>
     </header>
-    <!-- #endregion header -->
     <main>
-      <!-- #region hero -->
       <section class="section-hero">
         <div class="container">
           <h1 class="title-hero">Effective Solutions for Your Business</h1>
           <button type="button" class="button-hero">Order Service</button>
         </div>
       </section>
-      <!-- #endregion hero -->
-      <!-- #region about us -->
       <section class="section-about-us">
         <div class="container">
           <h2 class="visually-hidden">About us</h2>
@@ -118,16 +186,18 @@
           </ul>
         </div>
       </section>
-
-      <!-- #endregion about us -->
-      <!-- #region Our Team -->
       <section class="section-team">
         <div class="container">
           <h2 class="title-team">Our Team</h2>
           <ul class="list-team">
             <li class="list-item-team">
               <img
+                class="team-img"
                 src="./images/team/mark-guerrero.jpg"
+                srcset="
+                  ./images/team/mark-guerrero.jpg    1x,
+                  ./images/team/mark-guerrero-2x.jpg 2x
+                "
                 alt="Mark Guerrero"
                 width="264"
                 height="260"
@@ -137,8 +207,8 @@
                 <p class="list-profesion-team">Product Designer</p>
                 <ul class="socials-list">
                   <li class="socials-list-item">
-                    <a class="socials-list-link" href=""
-                      ><svg class="socials-icon" width="16" height="16">
+                    <a class="socials-list-link" href="">
+                      <svg class="socials-icon" width="16" height="16">
                         <use href="./images/icons.svg#icon-instagram"></use>
                       </svg>
                     </a>
@@ -151,15 +221,15 @@
                     </a>
                   </li>
                   <li class="socials-list-item">
-                    <a class="socials-list-link" href=""
-                      ><svg class="socials-icon" width="16" height="16">
+                    <a class="socials-list-link" href="">
+                      <svg class="socials-icon" width="16" height="16">
                         <use href="./images/icons.svg#icon-facebook"></use>
                       </svg>
                     </a>
                   </li>
                   <li class="socials-list-item">
-                    <a class="socials-list-link" href=""
-                      ><svg class="socials-icon" width="16" height="16">
+                    <a class="socials-list-link" href="">
+                      <svg class="socials-icon" width="16" height="16">
                         <use href="./images/icons.svg#icon-linkedin"></use>
                       </svg>
                     </a>
@@ -167,9 +237,15 @@
                 </ul>
               </div>
             </li>
+
             <li class="list-item-team">
               <img
+                class="team-img"
                 src="./images/team/tom-ford.jpg"
+                srcset="
+                  ./images/team/tom-ford.jpg    1x,
+                  ./images/team/tom-ford-2x.jpg 2x
+                "
                 alt="Tom Ford"
                 width="264"
                 height="260"
@@ -179,8 +255,8 @@
                 <p class="list-profesion-team">Frontend Developer</p>
                 <ul class="socials-list">
                   <li class="socials-list-item">
-                    <a class="socials-list-link" href=""
-                      ><svg class="socials-icon" width="16" height="16">
+                    <a class="socials-list-link" href="">
+                      <svg class="socials-icon" width="16" height="16">
                         <use href="./images/icons.svg#icon-instagram"></use>
                       </svg>
                     </a>
@@ -193,15 +269,15 @@
                     </a>
                   </li>
                   <li class="socials-list-item">
-                    <a class="socials-list-link" href=""
-                      ><svg class="socials-icon" width="16" height="16">
+                    <a class="socials-list-link" href="">
+                      <svg class="socials-icon" width="16" height="16">
                         <use href="./images/icons.svg#icon-facebook"></use>
                       </svg>
                     </a>
                   </li>
                   <li class="socials-list-item">
-                    <a class="socials-list-link" href=""
-                      ><svg class="socials-icon" width="16" height="16">
+                    <a class="socials-list-link" href="">
+                      <svg class="socials-icon" width="16" height="16">
                         <use href="./images/icons.svg#icon-linkedin"></use>
                       </svg>
                     </a>
@@ -209,9 +285,15 @@
                 </ul>
               </div>
             </li>
+
             <li class="list-item-team">
               <img
+                class="team-img"
                 src="./images/team/camila-garcia.jpg"
+                srcset="
+                  ./images/team/camila-garcia.jpg    1x,
+                  ./images/team/camila-garcia-2x.jpg 2x
+                "
                 alt="Camila Garcia"
                 width="264"
                 height="260"
@@ -221,8 +303,8 @@
                 <p class="list-profesion-team">Marketing</p>
                 <ul class="socials-list">
                   <li class="socials-list-item">
-                    <a class="socials-list-link" href=""
-                      ><svg class="socials-icon" width="16" height="16">
+                    <a class="socials-list-link" href="">
+                      <svg class="socials-icon" width="16" height="16">
                         <use href="./images/icons.svg#icon-instagram"></use>
                       </svg>
                     </a>
@@ -235,15 +317,15 @@
                     </a>
                   </li>
                   <li class="socials-list-item">
-                    <a class="socials-list-link" href=""
-                      ><svg class="socials-icon" width="16" height="16">
+                    <a class="socials-list-link" href="">
+                      <svg class="socials-icon" width="16" height="16">
                         <use href="./images/icons.svg#icon-facebook"></use>
                       </svg>
                     </a>
                   </li>
                   <li class="socials-list-item">
-                    <a class="socials-list-link" href=""
-                      ><svg class="socials-icon" width="16" height="16">
+                    <a class="socials-list-link" href="">
+                      <svg class="socials-icon" width="16" height="16">
                         <use href="./images/icons.svg#icon-linkedin"></use>
                       </svg>
                     </a>
@@ -251,9 +333,15 @@
                 </ul>
               </div>
             </li>
+
             <li class="list-item-team">
               <img
+                class="team-img"
                 src="./images/team/daniel-wilson.jpg"
+                srcset="
+                  ./images/team/daniel-wilson.jpg    1x,
+                  ./images/team/daniel-wilson-2x.jpg 2x
+                "
                 alt="Daniel Wilson"
                 width="264"
                 height="260"
@@ -263,8 +351,8 @@
                 <p class="list-profesion-team">UI Designer</p>
                 <ul class="socials-list">
                   <li class="socials-list-item">
-                    <a class="socials-list-link" href=""
-                      ><svg class="socials-icon" width="16" height="16">
+                    <a class="socials-list-link" href="">
+                      <svg class="socials-icon" width="16" height="16">
                         <use href="./images/icons.svg#icon-instagram"></use>
                       </svg>
                     </a>
@@ -277,15 +365,15 @@
                     </a>
                   </li>
                   <li class="socials-list-item">
-                    <a class="socials-list-link" href=""
-                      ><svg class="socials-icon" width="16" height="16">
+                    <a class="socials-list-link" href="">
+                      <svg class="socials-icon" width="16" height="16">
                         <use href="./images/icons.svg#icon-facebook"></use>
                       </svg>
                     </a>
                   </li>
                   <li class="socials-list-item">
-                    <a class="socials-list-link" href=""
-                      ><svg class="socials-icon" width="16" height="16">
+                    <a class="socials-list-link" href="">
+                      <svg class="socials-icon" width="16" height="16">
                         <use href="./images/icons.svg#icon-linkedin"></use>
                       </svg>
                     </a>
@@ -296,21 +384,41 @@
           </ul>
         </div>
       </section>
-      <!-- #endregion Our Team -->
-      <!-- #region our portfolio -->
       <section class="section-portfolio">
         <div class="container">
           <h2 class="title-portfolio">Our Portfolio</h2>
           <ul class="list-portfolio">
             <li class="list-item-portfolio">
               <div class="overlay-box">
-                <img
-                  src="./images/our-portfolio/banking-app-2.jpg"
-                  alt="Banking
-                App"
-                  width="360"
-                  height="300"
-                />
+                <picture>
+                  <source
+                    srcset="
+                      ./images/our-portfolio/banking-app-2.jpg    1x,
+                      ./images/our-portfolio/banking-app-2-2x.jpg 2x
+                    "
+                    media="(min-width: 1158px)"
+                  />
+                  <source
+                    srcset="
+                      ./images/our-portfolio/banking-app-2-tablet.jpg    1x,
+                      ./images/our-portfolio/banking-app-2-tablet-2x.jpg 2x
+                    "
+                    media="(min-width: 768px)"
+                  />
+                  <source
+                    srcset="
+                      ./images/our-portfolio/banking-app-2-tel.jpg    1x,
+                      ./images/our-portfolio/banking-app-2-tel-2x.jpg 2x
+                    "
+                    media="(max-width: 767px)"
+                  />
+                  <img
+                    src="./images/our-portfolio/banking-app-2.jpg"
+                    alt="Banking App"
+                    width="360"
+                    height="300"
+                  />
+                </picture>
                 <p class="overlay">
                   14 Stylish and User-Friendly App Design Concepts · Task
                   Manager App · Calorie Tracker App · Exotic Fruit Ecommerce App
@@ -322,14 +430,38 @@
                 <p class="list-description-portfolio">App</p>
               </div>
             </li>
+
             <li class="list-item-portfolio">
               <div class="overlay-box">
-                <img
-                  src="./images/our-portfolio/cashless-payment-2.jpg"
-                  alt="Cashless Payment"
-                  width="360"
-                  height="300"
-                />
+                <picture>
+                  <source
+                    srcset="
+                      ./images/our-portfolio/cashless-payment-2.jpg    1x,
+                      ./images/our-portfolio/cashless-payment-2-2x.jpg 2x
+                    "
+                    media="(min-width: 1158px)"
+                  />
+                  <source
+                    srcset="
+                      ./images/our-portfolio/cashless-payment-2-tablet.jpg    1x,
+                      ./images/our-portfolio/cashless-payment-2-tablet-2x.jpg 2x
+                    "
+                    media="(min-width: 768px)"
+                  />
+                  <source
+                    srcset="
+                      ./images/our-portfolio/cashless-payment-2-tel.jpg    1x,
+                      ./images/our-portfolio/cashless-payment-2-tel-2x.jpg 2x
+                    "
+                    media="(max-width: 767px)"
+                  />
+                  <img
+                    src="./images/our-portfolio/cashless-payment-2.jpg"
+                    alt="Cashless Payment"
+                    width="360"
+                    height="300"
+                  />
+                </picture>
                 <p class="overlay">
                   14 Stylish and User-Friendly App Design Concepts · Task
                   Manager App · Calorie Tracker App · Exotic Fruit Ecommerce App
@@ -341,14 +473,38 @@
                 <p class="list-description-portfolio">Marketing</p>
               </div>
             </li>
+
             <li class="list-item-portfolio">
               <div class="overlay-box">
-                <img
-                  src="./images/our-portfolio/meditation-app-2.jpg"
-                  alt="Meditation App"
-                  width="360"
-                  height="300"
-                />
+                <picture>
+                  <source
+                    srcset="
+                      ./images/our-portfolio/meditation-app-2.jpg    1x,
+                      ./images/our-portfolio/meditation-app-2-2x.jpg 2x
+                    "
+                    media="(min-width: 1158px)"
+                  />
+                  <source
+                    srcset="
+                      ./images/our-portfolio/meditation-app-2-tablet.jpg    1x,
+                      ./images/our-portfolio/meditation-app-2-tablet-2x.jpg 2x
+                    "
+                    media="(min-width: 768px)"
+                  />
+                  <source
+                    srcset="
+                      ./images/our-portfolio/meditation-app-2-tel.jpg    1x,
+                      ./images/our-portfolio/meditation-app-2-tel-2x.jpg 2x
+                    "
+                    media="(max-width: 767px)"
+                  />
+                  <img
+                    src="./images/our-portfolio/meditation-app-2.jpg"
+                    alt="Meditation App"
+                    width="360"
+                    height="300"
+                  />
+                </picture>
                 <p class="overlay">
                   14 Stylish and User-Friendly App Design Concepts · Task
                   Manager App · Calorie Tracker App · Exotic Fruit Ecommerce App
@@ -360,14 +516,38 @@
                 <p class="list-description-portfolio">App</p>
               </div>
             </li>
+
             <li class="list-item-portfolio">
               <div class="overlay-box">
-                <img
-                  src="./images/our-portfolio/taxi-service-2.jpg"
-                  alt="Taxi Service"
-                  width="360"
-                  height="300"
-                />
+                <picture>
+                  <source
+                    srcset="
+                      ./images/our-portfolio/taxi-service-2.jpg    1x,
+                      ./images/our-portfolio/taxi-service-2-2x.jpg 2x
+                    "
+                    media="(min-width: 1158px)"
+                  />
+                  <source
+                    srcset="
+                      ./images/our-portfolio/taxi-service-2-tablet.jpg    1x,
+                      ./images/our-portfolio/taxi-service-2-tablet-2x.jpg 2x
+                    "
+                    media="(min-width: 768px)"
+                  />
+                  <source
+                    srcset="
+                      ./images/our-portfolio/taxi-service-2-tel.jpg    1x,
+                      ./images/our-portfolio/taxi-service-2-tel-2x.jpg 2x
+                    "
+                    media="(max-width: 767px)"
+                  />
+                  <img
+                    src="./images/our-portfolio/taxi-service-2.jpg"
+                    alt="Taxi Service"
+                    width="360"
+                    height="300"
+                  />
+                </picture>
                 <p class="overlay">
                   14 Stylish and User-Friendly App Design Concepts · Task
                   Manager App · Calorie Tracker App · Exotic Fruit Ecommerce App
@@ -379,14 +559,38 @@
                 <p class="list-description-portfolio">Marketing</p>
               </div>
             </li>
+
             <li class="list-item-portfolio">
               <div class="overlay-box">
-                <img
-                  src="./images/our-portfolio/screen-illustrations-2.jpg"
-                  alt="Screen Illustrations"
-                  width="360"
-                  height="300"
-                />
+                <picture>
+                  <source
+                    srcset="
+                      ./images/our-portfolio/screen-illustrations-2.jpg    1x,
+                      ./images/our-portfolio/screen-illustrations-2-2x.jpg 2x
+                    "
+                    media="(min-width: 1158px)"
+                  />
+                  <source
+                    srcset="
+                      ./images/our-portfolio/screen-illustrations-2-tablet.jpg    1x,
+                      ./images/our-portfolio/screen-illustrations-2-tablet-2x.jpg 2x
+                    "
+                    media="(min-width: 768px)"
+                  />
+                  <source
+                    srcset="
+                      ./images/our-portfolio/screen-illustrations-2-tel.jpg    1x,
+                      ./images/our-portfolio/screen-illustrations-2-tel-2x.jpg 2x
+                    "
+                    media="(max-width: 767px)"
+                  />
+                  <img
+                    src="./images/our-portfolio/screen-illustrations-2.jpg"
+                    alt="Screen Illustrations"
+                    width="360"
+                    height="300"
+                  />
+                </picture>
                 <p class="overlay">
                   14 Stylish and User-Friendly App Design Concepts · Task
                   Manager App · Calorie Tracker App · Exotic Fruit Ecommerce App
@@ -398,14 +602,38 @@
                 <p class="list-description-portfolio">Design</p>
               </div>
             </li>
+
             <li class="list-item-portfolio">
               <div class="overlay-box">
-                <img
-                  src="./images/our-portfolio/online-courses-2.jpg"
-                  alt="Online Courses"
-                  width="360"
-                  height="300"
-                />
+                <picture>
+                  <source
+                    srcset="
+                      ./images/our-portfolio/online-courses-2.jpg    1x,
+                      ./images/our-portfolio/online-courses-2-2x.jpg 2x
+                    "
+                    media="(min-width: 1158px)"
+                  />
+                  <source
+                    srcset="
+                      ./images/our-portfolio/online-courses-2-tablet.jpg    1x,
+                      ./images/our-portfolio/online-courses-2-tablet-2x.jpg 2x
+                    "
+                    media="(min-width: 768px)"
+                  />
+                  <source
+                    srcset="
+                      ./images/our-portfolio/online-courses-2-tel.jpg    1x,
+                      ./images/our-portfolio/online-courses-2-tel-2x.jpg 2x
+                    "
+                    media="(max-width: 767px)"
+                  />
+                  <img
+                    src="./images/our-portfolio/online-courses-2.jpg"
+                    alt="Online Courses"
+                    width="360"
+                    height="300"
+                  />
+                </picture>
                 <p class="overlay">
                   14 Stylish and User-Friendly App Design Concepts · Task
                   Manager App · Calorie Tracker App · Exotic Fruit Ecommerce App
@@ -420,12 +648,10 @@
           </ul>
         </div>
       </section>
-      <!-- #endregion our portfolio -->
     </main>
-    <!-- #region footer -->
 
     <footer class="section-footer">
-      <div class="container">
+      <div class="container footer-container-wrapper">
         <div class="footer-information-container">
           <a href="./index.html" class="footer-logo"
             >Web<span class="logo-color-two">Studio</span></a
@@ -489,11 +715,7 @@
         </div>
       </div>
     </footer>
-    <!-- #endregion footer -->
-
-    <!-- #region backdrop -->
-
-    <div class="backdrop is-open">
+    <div class="backdrop">
       <div class="popup-contacts">
         <button class="close-popup" type="button">
           <svg class="close-popup-icon" width="8" height="8">
@@ -579,7 +801,5 @@
         </form>
       </div>
     </div>
-
-    <!-- #endregion backdrop -->
   </body>
 </html>
